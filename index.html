@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprende a navegar seguro</title>
+<style>
+:root{--blue:#2457a6;--navy:#17345f;--sky:#eaf2ff;--ink:#243247;--muted:#64748b;--green:#16835d;--gold:#f2b84b}
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(120deg,#17345f,#2d68bd);color:white;padding:38px 20px}
+.hero{max-width:1050px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;opacity:.85}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:10px 0}
+header p{max-width:700px;font-size:18px;margin:12px 0 0;color:#e5efff}
+.layout{max-width:1050px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:235px 1fr;gap:22px}
+nav,.panel{background:white;border:1px solid #e1e8f2;border-radius:15px;box-shadow:0 5px 18px #18345f0b}
+nav{padding:18px;height:max-content;position:sticky;top:16px}
+nav strong{display:block;margin:0 0 10px;color:var(--navy)}
+nav a{display:block;text-decoration:none;color:#40536d;padding:9px 10px;border-radius:8px;margin:3px 0}
+nav a:hover,nav a.active{background:var(--sky);color:var(--blue);font-weight:bold}
+main{min-width:0}.panel{padding:25px;margin-bottom:18px}
+h2{color:var(--navy);margin:0 0 12px;font-size:25px}
+h3{color:var(--blue);margin:18px 0 7px}
+.tag{display:inline-block;background:#eaf2ff;color:#2457a6;border-radius:30px;padding:4px 11px;font-size:13px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:16px}
+.tile{background:#f5f8fd;border-radius:12px;padding:15px;border:1px solid #e4ebf5}
+.tile b{display:block;color:var(--navy);margin-bottom:5px}
+.callout{border-left:4px solid var(--gold);background:#fff8e9;padding:13px 16px;border-radius:8px;margin:16px 0}
+.steps{padding-left:22px}.steps li{margin:8px 0}
+button{border:0;border-radius:9px;background:var(--blue);color:white;padding:10px 16px;font-weight:bold;cursor:pointer}
+button:hover{background:#173f80}
+.question{padding:14px;background:#f7f9fc;border:1px solid #e3eaf3;border-radius:10px;margin:13px 0}
+.question p{font-weight:bold;margin:0 0 8px}
+label{display:block;margin:6px 0;cursor:pointer}
+.feedback{font-weight:bold;margin-top:8px;min-height:24px}
+.good{color:var(--green)}.bad{color:#b43a36}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:13px}
+.progress{height:8px;background:#e6edf7;border-radius:20px;overflow:hidden;margin:12px 0 18px}
+.progress span{display:block;height:100%;width:0;background:#2c9b73;transition:width .25s}
+@media(max-width:760px){.layout{grid-template-columns:1fr}nav{position:static}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<div class="eyebrow">Recurso educativo · Tecnología</div>
+<h1>Aprende a navegar seguro</h1>
+<p>Descubre cómo proteger tus datos, reconocer riesgos en Internet y utilizar la tecnología de forma responsable.</p>
+</div></header>
+<div class="layout">
+<nav aria-label="Índice de contenidos">
+<strong>CONTENIDOS</strong>
+<a class="active" href="#inicio">1. Introducción</a>
+<a href="#datos">2. Protege tus datos</a>
+<a href="#riesgos">3. Riesgos en la red</a>
+<a href="#consejos">4. Buenos hábitos</a>
+<a href="#actividad">5. Comprueba lo aprendido</a>
+</nav>
+<main>
+<section class="panel" id="inicio">
+<span class="tag">1 · Introducción</span>
+<h2>¿Qué significa navegar de forma segura?</h2>
+<p>Navegar de forma segura consiste en utilizar Internet con cuidado para evitar engaños, proteger nuestra información y respetar a las demás personas. Cada vez que usamos una aplicación, una red social o una página web dejamos información sobre nosotros.</p>
+<div class="callout"><b>Idea clave:</b> antes de publicar, compartir o descargar algo, párate un momento y piensa si la página o la persona son de confianza.</div>
+<div class="grid">
+<div class="tile"><b>Privacidad</b>Controlar qué información personal compartimos.</div>
+<div class="tile"><b>Seguridad</b>Evitar accesos no autorizados a nuestras cuentas y dispositivos.</div>
+<div class="tile"><b>Respeto</b>Tratar bien a los demás también en Internet.</div>
+<div class="tile"><b>Pensamiento crítico</b>Comprobar la información antes de creerla o difundirla.</div>
+</div>
+</section>
+<section class="panel" id="datos">
+<span class="tag">2 · Protege tus datos</span>
+<h2>Tu información vale mucho</h2>
+<p>Los datos personales son aquellos que permiten identificarte o conocer detalles sobre ti. Algunos ejemplos son tu nombre completo, dirección, teléfono, contraseñas o ubicación.</p>
+<h3>Cómo crear una contraseña segura</h3>
+<ul class="steps">
+<li>Utiliza una contraseña larga y difícil de adivinar.</li>
+<li>No uses la misma contraseña en todas tus cuentas.</li>
+<li>No la compartas con otras personas.</li>
+<li>Activa la verificación en dos pasos cuando esté disponible.</li>
+</ul>
+<div class="callout">Una empresa o un servicio legítimo no debería pedirte tu contraseña por un mensaje inesperado.</div>
+</section>
+<section class="panel" id="riesgos">
+<span class="tag">3 · Riesgos en la red</span>
+<h2>Aprende a reconocerlos</h2>
+<div class="grid">
+<div class="tile"><b>Phishing</b>Mensajes o páginas falsas que intentan engañarte para conseguir datos personales.</div>
+<div class="tile"><b>Suplantación</b>Alguien se hace pasar por otra persona o entidad para engañar.</div>
+<div class="tile"><b>Malware</b>Programas dañinos que pueden afectar a un dispositivo o a su información.</div>
+<div class="tile"><b>Desinformación</b>Contenido falso o manipulado que se comparte como si fuera verdadero.</div>
+</div>
+<h3>¿Qué señales deben hacerte desconfiar?</h3>
+<ul>
+<li>Mensajes que meten mucha prisa o prometen premios inesperados.</li>
+<li>Enlaces extraños o direcciones web con errores.</li>
+<li>Archivos adjuntos que no esperabas recibir.</li>
+<li>Solicitudes de contraseñas, códigos o datos privados.</li>
+</ul>
+</section>
+<section class="panel" id="consejos">
+<span class="tag">4 · Buenos hábitos</span>
+<h2>Pequeñas acciones que ayudan mucho</h2>
+<ol class="steps">
+<li>Comprueba que una web es la oficial antes de introducir datos.</li>
+<li>Descarga aplicaciones desde tiendas o páginas oficiales.</li>
+<li>Mantén actualizado el sistema y las aplicaciones.</li>
+<li>Configura la privacidad de tus redes sociales.</li>
+<li>Si algo te incomoda o te parece sospechoso, no respondas y pide ayuda a una persona adulta de confianza.</li>
+</ol>
+<p><b>Recuerda:</b> si recibes un mensaje sospechoso, no pulses sus enlaces. Entra por tu cuenta en la aplicación o web oficial para comprobarlo.</p>
+</section>
+<section class="panel" id="actividad">
+<span class="tag">5 · Actividad interactiva</span>
+<h2>Comprueba lo aprendido</h2>
+<p>Responde a las preguntas y pulsa «Corregir» para ver tu resultado.</p>
+<div class="progress"><span id="bar"></span></div>
+<form id="quiz">
+<div class="question"><p>1. ¿Qué debes hacer si recibes un enlace sospechoso?</p>
+<label><input type="radio" name="q1" value="a"> Abrirlo para ver qué contiene.</label>
+<label><input type="radio" name="q1" value="b"> No abrirlo y comprobar el mensaje por otro medio.</label>
+<label><input type="radio" name="q1" value="c"> Reenviarlo a tus contactos.</label><div class="feedback" id="f1"></div></div>
+<div class="question"><p>2. ¿Cuál es una buena práctica para tus contraseñas?</p>
+<label><input type="radio" name="q2" value="a"> Usar la misma en todas las cuentas.</label>
+<label><input type="radio" name="q2" value="b"> Compartirla con tus amistades.</label>
+<label><input type="radio" name="q2" value="c"> Crear contraseñas largas y diferentes.</label><div class="feedback" id="f2"></div></div>
+<div class="question"><p>3. ¿Qué es el phishing?</p>
+<label><input type="radio" name="q3" value="a"> Un engaño para conseguir información personal.</label>
+<label><input type="radio" name="q3" value="b"> Una actualización del ordenador.</label>
+<label><input type="radio" name="q3" value="c"> Una aplicación para estudiar.</label><div class="feedback" id="f3"></div></div>
+<div class="question"><p>4. ¿Qué debes hacer antes de compartir una noticia?</p>
+<label><input type="radio" name="q4" value="a"> Compartirla rápidamente.</label>
+<label><input type="radio" name="q4" value="b"> Comprobar si procede de una fuente fiable.</label>
+<label><input type="radio" name="q4" value="c"> Fijarte solo en el titular.</label><div class="feedback" id="f4"></div></div>
+<div class="question"><p>5. Si algo que ocurre en Internet te preocupa, ¿qué puedes hacer?</p>
+<label><input type="radio" name="q5" value="a"> Guardártelo siempre.</label>
+<label><input type="radio" name="q5" value="b"> Responder con insultos.</label>
+<label><input type="radio" name="q5" value="c"> Pedir ayuda a una persona adulta de confianza.</label><div class="feedback" id="f5"></div></div>
+<button type="button" onclick="corregir()">Corregir respuestas</button>
+<button type="reset" style="background:#64748b;margin-left:6px" onclick="limpiar()">Reiniciar</button>
+<div class="feedback" id="resultado" aria-live="polite"></div>
+</form>
+</section>
+</main>
+</div>
+<footer>Recurso educativo · Aprende, piensa y navega con seguridad</footer>
+<script>
+const correctas={q1:"b",q2:"c",q3:"a",q4:"b",q5:"c"};
+function corregir(){
+ let puntos=0,respondidas=0;
+ Object.entries(correctas).forEach(([q,ans],i)=>{
+  const elegido=document.querySelector('input[name="'+q+'"]:checked');
+  const f=document.getElementById('f'+(i+1));
+  if(elegido){respondidas++;if(elegido.value===ans){puntos++;f.textContent="¡Correcto!";f.className="feedback good"}else{f.textContent="No es correcto. Revisa el apartado correspondiente.";f.className="feedback bad"}}
+  else{f.textContent="Te falta responder esta pregunta.";f.className="feedback bad"}
+ });
+ document.getElementById('resultado').textContent="Resultado: "+puntos+" de 5 respuestas correctas.";
+ document.getElementById('resultado').className="feedback "+(puntos>=4?"good":"");
+ document.getElementById('bar').style.width=(respondidas/5*100)+"%";
+}
+function limpiar(){
+ document.querySelectorAll('.feedback').forEach((e)=>{if(e.id!=="resultado")e.textContent=""});
+ document.getElementById('resultado').textContent="";
+ document.getElementById('bar').style.width="0";
+}
+const links=document.querySelectorAll('nav a');
+links.forEach(a=>a.addEventListener('click',()=>{links.forEach(x=>x.classList.remove('active'));a.classList.add('active')}));
+</script>
+</body></html>
